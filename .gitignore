@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+apps/
+reports/
+/jspm_packages/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage/
+.nyc_output/
+
+# Grunt intermediate storage
+.grunt/
+
+# Compiled binary addons
+build/Release/
+
+# Optional npm cache
+.npm/
+
+# Optional eslint cache
+.eslintcache
+
+# Environment variables
+.env
+.env.test
+
+# Distribution/build folders
+dist/
+build/
+.bin/
+
+# WebdriverIO specific
+/geckodriver*
+!/*/geckodriver
+*.tar.gz
+tsconfig.tsbuildinfo
